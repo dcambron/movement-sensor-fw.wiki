@@ -27,9 +27,9 @@ Note that each command will be listed below with a starting "A/". This "A" is ju
 
 * A/AO/O    Command to get the next log page. Response Format is A/<log index>,<timestamp>,<Event code> . Each time you send this command, the log page in the response will be incremented by 1.  Such that if the size of the log is 600 entries, then you need to send this command and get the response 600 times. to download all of the data.
 Event Codes:
-* LOGGER_EVT_MOVEMENT_DETECTED (0)
-* LOGGER_EVT_LIGHTS_ON (1)
-* LOGGER_EVT_LIGHTS_OFF (2)
+LOGGER_EVT_MOVEMENT_DETECTED=(0),
+LOGGER_EVT_LIGHTS_ON=(1),
+LOGGER_EVT_LIGHTS_OFF=(2),
 
 * A/AO/G    Command to read the size of the log, get current timestamp, and get lux threshold.  Response format:  A/<number of log pages>,<current timestamp>,<current lux threshold>
 
