@@ -36,12 +36,12 @@ LOGGER_EVT_LIGHTS_OFF=(2),
 * A/AO/A    Clear the log.  Response: A/OK
 * A/AO/PROP760  Command to set the lux threshold to the number that appears after PROP.  IN this case, it would set the lux threshold to 760 lux.  Responds with "A/OK"
 
-# App Behavior
+# Script Behavior
 
-An App is included in this repository to facilitate downloading data from the device.  The App:
+A python script is included in this repository to facilitate downloading data from the device.  The script:
 1. Searches for and connects to the devices
-2. Provides a 'download' button which downloads the logs from the devices and saves them to a file on your phone
-3. Upon Connection, does the A/AO/G command and displays the size of the log and the current timestamp.
+2. prints the entirety of the logs
+3. clears the log at the end
 
 
 
